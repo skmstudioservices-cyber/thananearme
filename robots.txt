@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thananearme.pages.dev/sitemap.xml
