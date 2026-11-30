@@ -1,0 +1,74 @@
+{
+  "origin": "https://thananearme.pages.dev",
+  "siteName": "Thana Near Me",
+  "slug": "police-station-visit-and-emergency-guide",
+  "categoryLabel": "police station",
+  "kicker": "Public safety and police services",
+  "title": "Finding a Police Station in India: Emergency Help, Complaints and Visit Checklist",
+  "description": "A practical guide to locating a police station, understanding emergency options, preparing information for a complaint and verifying local jurisdiction.",
+  "intro": "A nearby police station result can help you identify a place to contact, but the right route depends on urgency and jurisdiction. Keep emergency contact options separate from routine visits, and use official state police channels for current procedures.",
+  "guideCardTitle": "Police station guide: emergencies, complaints and documents",
+  "guideCardDescription": "Understand when to use emergency help, what information to prepare and how to verify jurisdiction.",
+  "sections": [
+    {
+      "heading": "For an immediate emergency, do not rely on a directory map",
+      "body": "If someone is in immediate danger or needs urgent police assistance, use India's emergency response number 112 or the official emergency channel available in your state. A map listing may be outdated, may show a non-operational office or may not identify the correct response unit. Give the dispatcher your location, callback number and a concise description of the incident.",
+      "points": [
+        "Call 112 for emergency response; do not wait to browse map listings.",
+        "Move to a safer public place when doing so does not increase risk.",
+        "Share landmarks or a location pin if safe.",
+        "Preserve evidence without confronting a suspected offender."
+      ]
+    },
+    {
+      "heading": "Prepare clear information for a routine complaint",
+      "body": "For a non-emergency visit, write down the date, time, location and a factual sequence of events. Include names or contact details only when relevant and available. Keep copies of supporting documents and evidence, but do not hand over your only original unless the official process requires it. Ask for an acknowledgement or reference number.",
+      "points": [
+        "Carry a government photo ID if requested.",
+        "Keep copies of relevant messages, photographs, receipts or vehicle details.",
+        "Ask which station has jurisdiction for the incident location.",
+        "Use the state police website to check online complaint or e-FIR availability."
+      ]
+    },
+    {
+      "heading": "Verify the station before travelling",
+      "body": "Check the official state or city police directory for the station's address, phone number, jurisdiction and public-facing services. A police outpost, traffic unit, women and child help desk, cyber cell and full police station may have different responsibilities. Call the official number to confirm the correct office and public counter hours.",
+      "points": [
+        "Confirm whether the listing is a station, outpost or specialist unit.",
+        "Check jurisdiction for the place where the incident occurred.",
+        "Do not post sensitive personal information in public map feedback.",
+        "If a complaint is not accepted, consult the official state police grievance channel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which number should I call for a police emergency in India?",
+      "a": "Use 112 for emergency response in India. Provide your location and a concise description of the emergency."
+    },
+    {
+      "q": "Can I file a police complaint online?",
+      "a": "Some states and cities provide online complaint or e-FIR services, but availability and eligible complaint categories differ. Use the official state police website."
+    },
+    {
+      "q": "How do I find the police station with jurisdiction?",
+      "a": "Check the state or city police directory and ask the official control room or station to confirm jurisdiction. The nearest station geographically is not always responsible."
+    },
+    {
+      "q": "What should I take when visiting a police station?",
+      "a": "Carry identification if requested, a written factual timeline and copies of relevant evidence or documents. Keep originals and ask for an acknowledgement when submitting information."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Emergency Response Support System 112",
+      "url": "https://112.gov.in/",
+      "note": "Official emergency response information for India."
+    },
+    {
+      "label": "Digital Police portal",
+      "url": "https://digitalpolice.gov.in/",
+      "note": "Official portal for available police citizen services."
+    }
+  ]
+}
