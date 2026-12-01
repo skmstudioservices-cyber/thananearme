@@ -70,5 +70,66 @@
       "url": "https://digitalpolice.gov.in/",
       "note": "Official portal for available police citizen services."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "police-thana-complaint-preparation-and-official-help-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "police station",
+      "title": "Police Thana Visit: Complaint Preparation, Acknowledgements and Official Help",
+      "description": "Prepare for a police-thana visit with jurisdiction checks, incident notes, relevant records and guidance on official emergency channels.",
+      "intro": "A thana location listing can help you find a police building, but it does not confirm jurisdiction, desk hours or the right process for your situation. For immediate danger in India call 112; for non-urgent matters confirm the responsible station and official contact before travelling.",
+      "sections": [
+        {
+          "heading": "Check jurisdiction and the correct contact",
+          "body": "The police station nearest to your current location may not be responsible for the place where an incident occurred. Use the state police website or published district contacts to confirm the correct thana for non-urgent matters. If there is immediate danger, contact emergency response without waiting to verify a map result.",
+          "points": [
+            "Call 112 in India for immediate danger or urgent assistance.",
+            "Confirm the police district and thana for non-urgent matters.",
+            "Use official police contact information rather than unsolicited numbers."
+          ]
+        },
+        {
+          "heading": "Prepare a clear complaint record",
+          "body": "Write down what happened, when and where, and the names of relevant people or witnesses if known. Preserve original messages, photos and documents. Provide factual information and ask for the acknowledgement, diary entry or reference that applies to the process used by the station.",
+          "points": [
+            "Prepare a factual timeline and location details.",
+            "Preserve original digital and physical records.",
+            "Keep the acknowledgement or complaint reference supplied."
+          ]
+        },
+        {
+          "heading": "Follow up through official channels",
+          "body": "Use the reference number and published police contact or grievance route for follow-up. Avoid paying intermediaries or sharing OTPs, passwords or financial credentials. For questions about legal rights or procedure, speak with a qualified advocate rather than relying on a station-directory page.",
+          "points": [
+            "Use the official reference and follow-up channel.",
+            "Do not pay anyone promising guaranteed police action.",
+            "Seek qualified legal advice for procedural questions."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I visit a thana or call emergency services?",
+          "a": "For immediate danger or urgent assistance in India call 112. For non-urgent matters, confirm the correct station and contact through official police channels."
+        },
+        {
+          "q": "What details should I prepare for a police complaint?",
+          "a": "Prepare a factual timeline, date, time, location and relevant original records, and keep the acknowledgement or reference supplied."
+        },
+        {
+          "q": "Can a thana directory tell me the complaint procedure?",
+          "a": "No. Use the official state police information or ask the station directly; consult a qualified advocate for legal advice."
+        }
+      ],
+      "sources": [
+        {
+          "label": "112 India Emergency Response Support System",
+          "url": "https://112.gov.in/",
+          "note": "Official emergency-response channel."
+        }
+      ]
+    }
   ]
 }
